@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "626937783270",
+    "project_id": "sanamg-778c4",
+    "storage_bucket": "sanamg-778c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626937783270:android:89d1176daf25b2255dec27",
+        "android_client_info": {
+          "package_name": "com.example.flame2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsuq6M0kaqEXw8ZJpoyNRykApK_m9Isp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
