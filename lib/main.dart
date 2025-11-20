@@ -1,7 +1,7 @@
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flame2/bloc/game/cubit/game_cubit.dart';
-import 'package:flame2/main_game.dart';
+import 'package:flame2/splash_screen.dart';
 import 'package:flame2/widgets/audio_helper.dart';
 import 'package:flame2/widgets/service_locator.dart';
 import 'package:flutter/material.dart';
@@ -37,7 +37,7 @@ class MyApp extends StatelessWidget {
         navigatorObservers: [
           FirebaseAnalyticsObserver(analytics: FirebaseAnalytics.instance),
         ],
-        home: MainGame(),
+        home: SplashScreen(),
       ),
     );
   }
