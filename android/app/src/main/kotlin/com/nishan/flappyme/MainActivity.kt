@@ -1,4 +1,4 @@
-package com.example.flame2
+package com.nishan.flappyme
 
 import io.flutter.embedding.android.FlutterActivity
 

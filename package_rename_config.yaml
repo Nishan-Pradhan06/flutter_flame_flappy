@@ -1,0 +1,13 @@
+package_rename_config:
+  android:
+    app_name: FlappyMe
+    package_name: com.nishan.flappyme
+    override_old_package: com.example.flame2
+    lang: 
+
+  web:
+    app_name: FlappyMe
+    short_app_name: FlappyMe
+    description: An exciting Flappy Bird style game made with Flutter and Flame.
+    lang: en
+
