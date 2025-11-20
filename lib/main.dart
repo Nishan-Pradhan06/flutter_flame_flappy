@@ -1,3 +1,5 @@
+import 'package:firebase_analytics/firebase_analytics.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flame2/bloc/game/cubit/game_cubit.dart';
 import 'package:flame2/main_game.dart';
 import 'package:flame2/widgets/audio_helper.dart';
@@ -6,7 +8,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
   await setupServiceLocator();
+  await Firebase.initializeApp();
+
+  await FirebaseAnalytics.instance.setConsent(
+    adStorageConsentGranted: true,
+    analyticsStorageConsentGranted: true,
+  );
+
+  await FirebaseAnalytics.instance.setAnalyticsCollectionEnabled(true);
+
   runApp(MyApp());
 }
 
@@ -22,6 +34,9 @@ class MyApp extends StatelessWidget {
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         title: 'Flappy Game',
+        navigatorObservers: [
+          FirebaseAnalyticsObserver(analytics: FirebaseAnalytics.instance),
+        ],
         home: MainGame(),
       ),
     );
